@@ -1,0 +1,31 @@
+id,language,claim,expected_status,actual_status,correct,expected_category,actual_category,category_correct,trusted_source_count,note
+E01,en,vaccine microchip claim,fact_checked_false,fact_checked_false,True,conflicting,conflicting,True,1,A relevant fact-check source rated this claim as false or misleading.
+E02,en,schools closed forever rumor,fact_checked_false,fact_checked_false,True,conflicting,conflicting,True,1,A relevant fact-check source rated this claim as false or misleading.
+E03,bn,বিনামূল্যে স্মার্টফোন নিবন্ধন বার্তা,fact_checked_false,fact_checked_false,True,conflicting,conflicting,True,1,A relevant fact-check source rated this claim as false or misleading.
+E04,en,celebrity death social media post,fact_checked_false,fact_checked_false,True,conflicting,conflicting,True,1,A relevant fact-check source rated this claim as false or misleading.
+E05,bn,ব্যাংক সবাইকে বিনামূল্যে টাকা দেবে,fact_checked_false,fact_checked_false,True,conflicting,conflicting,True,1,A relevant fact-check source rated this claim as false or misleading.
+E06,en,new bridge opened today,fact_checked_true,fact_checked_true,True,supporting,supporting,True,1,A relevant fact-check source supports this claim.
+E07,bn,পাবলিক পরীক্ষার তারিখ ঘোষণা,fact_checked_true,fact_checked_true,True,supporting,supporting,True,1,A relevant fact-check source supports this claim.
+E08,en,government holiday declared,fact_checked_true,fact_checked_true,True,supporting,supporting,True,1,A relevant fact-check source supports this claim.
+E09,bn,নতুন হাসপাতাল সেবা চালু হয়েছে,fact_checked_true,fact_checked_true,True,supporting,supporting,True,1,A relevant fact-check source supports this claim.
+E10,en,official rainfall warning issued,fact_checked_true,fact_checked_true,True,supporting,supporting,True,1,A relevant fact-check source supports this claim.
+E11,bn,নতুন শিক্ষা নীতি ঘোষণা,supported_by_sources,supported_by_sources,True,supporting,supporting,True,2,At least two independent trusted sources contain a matching report.
+E12,en,national cricket squad announced,supported_by_sources,supported_by_sources,True,supporting,supporting,True,2,At least two independent trusted sources contain a matching report.
+E13,bn,মেট্রোরেলের সময়সূচি পরিবর্তন,supported_by_sources,supported_by_sources,True,supporting,supporting,True,2,At least two independent trusted sources contain a matching report.
+E14,en,university admission result published,supported_by_sources,supported_by_sources,True,supporting,supporting,True,2,At least two independent trusted sources contain a matching report.
+E15,bn,উপকূলে ঝড়ের সতর্কতা জারি,supported_by_sources,supported_by_sources,True,supporting,supporting,True,2,At least two independent trusted sources contain a matching report.
+E16,en,local road repair begins,limited_evidence,limited_evidence,True,limited,limited,True,1,Only one relevant trusted source was found. More evidence is needed.
+E17,bn,জেলা হাসপাতালে নতুন অ্যাম্বুলেন্স,limited_evidence,limited_evidence,True,limited,limited,True,1,Only one relevant trusted source was found. More evidence is needed.
+E18,en,rail ticket rule updated,limited_evidence,limited_evidence,True,limited,limited,True,1,Only one relevant trusted source was found. More evidence is needed.
+E19,bn,স্কুল বৃত্তির তালিকা প্রকাশ,limited_evidence,limited_evidence,True,limited,limited,True,1,Only one relevant trusted source was found. More evidence is needed.
+E20,en,river ferry service resumes,limited_evidence,limited_evidence,True,limited,limited,True,1,Only one relevant trusted source was found. More evidence is needed.
+E21,bn,মন্ত্রীর পদত্যাগের দাবি,conflicting_evidence,conflicting_evidence,True,conflicting,conflicting,True,2,Trusted fact-check results do not agree. Manual review is needed.
+E22,en,food price notice claim,conflicting_evidence,conflicting_evidence,True,conflicting,conflicting,True,2,Trusted fact-check results do not agree. Manual review is needed.
+E23,bn,নির্বাচনের তারিখের বার্তা,conflicting_evidence,conflicting_evidence,True,conflicting,conflicting,True,2,Trusted fact-check results do not agree. Manual review is needed.
+E24,en,miracle medicine cures disease,not_enough_evidence,not_enough_evidence,True,insufficient,insufficient,True,0,No sufficiently matching trusted source was found.
+E25,bn,অজানা কোম্পানি বৃত্তি দিচ্ছে,not_enough_evidence,not_enough_evidence,True,insufficient,insufficient,True,0,No sufficiently matching trusted source was found.
+E26,en,secret tax refund message,not_enough_evidence,not_enough_evidence,True,insufficient,insufficient,True,0,No sufficiently matching trusted source was found.
+E27,bn,ভাইরাল পশুর আক্রমণের ভিডিও,not_enough_evidence,not_enough_evidence,True,insufficient,insufficient,True,0,No sufficiently matching trusted source was found.
+E28,en,unverified airport closure post,not_enough_evidence,not_enough_evidence,True,insufficient,insufficient,True,0,No sufficiently matching trusted source was found.
+E29,bn,তাৎক্ষণিক চাকরির অফার বার্তা,not_enough_evidence,not_enough_evidence,True,insufficient,insufficient,True,0,No sufficiently matching trusted source was found.
+E30,bn,বিনামূল্যে বিদ্যুতের নিবন্ধন লিংক,not_enough_evidence,not_enough_evidence,True,insufficient,insufficient,True,0,No sufficiently matching trusted source was found.

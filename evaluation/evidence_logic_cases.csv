@@ -1,0 +1,31 @@
+id,language,claim,model_prediction,expected_status,result_1_source,result_1_title,result_2_source,result_2_title
+E01,en,vaccine microchip claim,fake,fact_checked_false,AFP Fact Check,Vaccine microchip claim is false,,
+E02,en,schools closed forever rumor,fake,fact_checked_false,Rumor Scanner,Schools closed forever rumor is fake,,
+E03,bn,বিনামূল্যে স্মার্টফোন নিবন্ধন বার্তা,fake,fact_checked_false,BOOM Bangladesh,বিনামূল্যে স্মার্টফোন নিবন্ধন বার্তাটি misleading,,
+E04,en,celebrity death social media post,fake,fact_checked_false,BDFactCheck,Celebrity death social media post is a hoax,,
+E05,bn,ব্যাংক সবাইকে বিনামূল্যে টাকা দেবে,fake,fact_checked_false,AFP Fact Check,ব্যাংক সবাইকে বিনামূল্যে টাকা দেবে দাবিটি false,,
+E06,en,new bridge opened today,real,fact_checked_true,Rumor Scanner,New bridge opened today claim is not false,,
+E07,bn,পাবলিক পরীক্ষার তারিখ ঘোষণা,real,fact_checked_true,BOOM Bangladesh,পাবলিক পরীক্ষার তারিখ ঘোষণার খবর not fake,,
+E08,en,government holiday declared,real,fact_checked_true,BDFactCheck,Government holiday declared report is not false,,
+E09,bn,নতুন হাসপাতাল সেবা চালু হয়েছে,real,fact_checked_true,AFP Fact Check,নতুন হাসপাতাল সেবা চালু হওয়ার খবর not fake,,
+E10,en,official rainfall warning issued,real,fact_checked_true,Rumor Scanner,Official rainfall warning issued is not false,,
+E11,bn,নতুন শিক্ষা নীতি ঘোষণা,real,supported_by_sources,BBC Bangla,নতুন শিক্ষা নীতি ঘোষণা করা হয়েছে,Prothom Alo,কর্মকর্তারা নতুন শিক্ষা নীতি ব্যাখ্যা করেছেন
+E12,en,national cricket squad announced,real,supported_by_sources,The Daily Star,National cricket squad announced for tournament,bdnews24,Board publishes national cricket squad
+E13,bn,মেট্রোরেলের সময়সূচি পরিবর্তন,real,supported_by_sources,Dhaka Tribune,সোমবার থেকে মেট্রোরেলের সময়সূচি পরিবর্তন,BSS,কর্তৃপক্ষ মেট্রোরেলের নতুন সময়সূচি নিশ্চিত করেছে
+E14,en,university admission result published,real,supported_by_sources,Prothom Alo,University admission result published online,BBC Bangla,Students check university admission result
+E15,bn,উপকূলে ঝড়ের সতর্কতা জারি,real,supported_by_sources,BSS,বন্দরগুলোতে উপকূলীয় ঝড়ের সতর্কতা জারি,The Daily Star,আবহাওয়া অফিস উপকূলে ঝড়ের সতর্কতা দিয়েছে
+E16,en,local road repair begins,real,limited_evidence,The Daily Star,Local road repair begins this week,,
+E17,bn,জেলা হাসপাতালে নতুন অ্যাম্বুলেন্স,real,limited_evidence,bdnews24,জেলা হাসপাতালে নতুন অ্যাম্বুলেন্স দেওয়া হয়েছে,,
+E18,en,rail ticket rule updated,real,limited_evidence,BBC Bangla,Rail ticket rule updated for passengers,,
+E19,bn,স্কুল বৃত্তির তালিকা প্রকাশ,real,limited_evidence,Prothom Alo,স্কুল বৃত্তির তালিকা অনলাইনে প্রকাশ করা হয়েছে,,
+E20,en,river ferry service resumes,real,limited_evidence,BSS,River ferry service resumes after repair,,
+E21,bn,মন্ত্রীর পদত্যাগের দাবি,fake,conflicting_evidence,AFP Fact Check,মন্ত্রীর পদত্যাগের দাবিটি false,Rumor Scanner,মন্ত্রীর পদত্যাগের দাবিটি not false
+E22,en,food price notice claim,real,conflicting_evidence,BOOM Bangladesh,Food price notice claim is misleading,BDFactCheck,Food price notice claim is not fake
+E23,bn,নির্বাচনের তারিখের বার্তা,fake,conflicting_evidence,Rumor Scanner,নির্বাচনের তারিখের বার্তাটি fake,AFP Fact Check,নির্বাচনের তারিখের বার্তাটি not false
+E24,en,miracle medicine cures disease,fake,not_enough_evidence,Random Health Blog,Miracle medicine cures disease immediately,,
+E25,bn,অজানা কোম্পানি বৃত্তি দিচ্ছে,fake,not_enough_evidence,Social Media Update,অজানা কোম্পানি আজ বৃত্তি দিচ্ছে,,
+E26,en,secret tax refund message,fake,not_enough_evidence,Personal Finance Blog,Secret tax refund message for everyone,,
+E27,bn,ভাইরাল পশুর আক্রমণের ভিডিও,fake,not_enough_evidence,Video Sharing Page,ভাইরাল পশুর আক্রমণের ভিডিও অনলাইনে প্রকাশিত,,
+E28,en,unverified airport closure post,fake,not_enough_evidence,Community Forum,Unverified airport closure post discussed,,
+E29,bn,তাৎক্ষণিক চাকরির অফার বার্তা,fake,not_enough_evidence,Career Tips Blog,তাৎক্ষণিক চাকরির অফার বার্তা ছড়িয়ে পড়েছে,,
+E30,bn,বিনামূল্যে বিদ্যুতের নিবন্ধন লিংক,fake,not_enough_evidence,Unknown News Page,বিনামূল্যে বিদ্যুতের নিবন্ধন লিংক পাওয়া যাচ্ছে,,
